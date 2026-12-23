@@ -3,6 +3,7 @@
 A personal assistant for Macs with Apple silicon, and as a test version for Windows. The AI runs on your own computer.
 
 - **Chat and voice:** answers questions, searches the web, sets timers and alarms, speaks with its own natural voice and listens
+- **Uses its own app:** ask for any section, button or tool in your own words, like "take the car apart and spin it"
 - **Web browser:** with tabs and favourites; Jarvis can summarise the open page
 - **Home:** widgets you can move and resize
 - **3D studio:** designs objects from your description, which you can move with the mouse or your hands
