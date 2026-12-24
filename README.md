@@ -4,6 +4,7 @@ A personal assistant for Macs with Apple silicon, and as a test version for Wind
 
 - **Chat and voice:** answers questions, searches the web, sets timers and alarms, speaks with its own natural voice and listens
 - **Uses its own app:** ask for any section, button or tool in your own words, like "take the car apart and spin it"
+- **Code:** say what you want built, like "make a snake game as a web page"; the coding agent [OpenCode](https://github.com/anomalyco/opencode), included in Jarvis, writes, runs and corrects it
 - **Web browser:** with tabs and favourites; Jarvis can summarise the open page
 - **Home:** widgets you can move and resize
 - **3D studio:** designs objects from your description, which you can move with the mouse or your hands
@@ -29,6 +30,13 @@ After that, Jarvis tells you when a new version is ready and installs it with on
 3. Follow the installer, start Jarvis and download an AI model, about 4 GB.
 
 It needs 64-bit Windows 10 (version 1903) or later. 16 GB of memory is recommended. Not available there yet: listening through the microphone, reading PDF files, changing the volume and one-click updates; Jarvis opens this page when a new version is ready.
+
+## Before you let it code
+
+- A larger AI model, `gpt-oss:20b` (13.8 GB, needs 24 GB of memory), writes much better programs than the small one for the chat. The Code section offers it.
+- **On a Mac** the agent is locked in: it can only change the project folder, and it reaches the internet only if you allow it. Commands ask first, except those that only list or show files.
+- **On Windows** there is no such lock. Every command asks first, so read it before you allow it.
+- Jarvis tries finished web pages and has crashes repaired, but it does not find every mistake.
 
 ## Privacy
 
